@@ -579,7 +579,7 @@
   function fetchFlag() {
     flagValue.textContent = 'connecting to server…';
 
-    fetch('https://whcsctf-api-bdu8.onrender.com/api/RedLightGreenLight')
+    fetch('https://whcsctf-api-jp4l.onrender.com/api/RedLightGreenLight')
       .then(r => {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();

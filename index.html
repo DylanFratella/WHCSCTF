@@ -265,7 +265,7 @@ function loadProgress() {
    ════════════════════════════════════════════════════════ */
 async function initSessionToken() {
   try {
-    const res = await fetch("https://whcsctf-api-bdu8.onrender.com/api/session");
+    const res = await fetch("https://whcsctf-api-jp4l.onrender.com/api/session");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     sessionStorage.setItem('whcs_token', data.token);
@@ -320,7 +320,7 @@ async function getOrCreateUser() {
   // ── Server-side profanity check (fail open on any error) ─
   try {
     const res = await fetch(
-      `https://whcsctf-api-bdu8.onrender.com/api/checkname?name=${encodeURIComponent(trimmed)}`
+      `https://whcsctf-api-jp4l.onrender.com/api/checkname?name=${encodeURIComponent(trimmed)}`
     );
     if (res.ok) {
       const result = await res.json();
@@ -358,7 +358,7 @@ async function init() {
   
   let rawData;
   try {
-    const res = await fetch("https://whcsctf-api-bdu8.onrender.com/api/challenges", {
+    const res = await fetch("https://whcsctf-api-jp4l.onrender.com/api/challenges", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
